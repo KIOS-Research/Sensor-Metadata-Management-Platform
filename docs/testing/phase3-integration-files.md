@@ -69,7 +69,6 @@ All paths changed or added relative to main `65d35dee3d4d9370b52a1c47122b419bf57
 - `docs/development/argyris-api-examples.md`
 - `docs/development/argyris-backend.md`
 - `docs/development/department-organisation-backfill.md`
-- `docs/development/phase3-ai-development-log.md`
 - `docs/development/phase3-integration.md`
 - `docs/development/session-authentication.md`
 - `docs/testing/phase3-integration-files.md`

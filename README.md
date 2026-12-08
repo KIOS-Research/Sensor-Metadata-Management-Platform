@@ -124,8 +124,8 @@ See the [API contract and permission boundary](docs/development/argyris-api-exam
 Requirements: [Docker Desktop](https://www.docker.com/products/docker-desktop/) (or Docker Engine with Compose) and Git. Nothing else needs to be installed.
 
 ```sh
-git clone https://github.com/chrystaleni/sensor-metadata-platform.git
-cd sensor-metadata-platform
+git clone https://github.com/KIOS-Research/Sensor-Metadata-Management-Platform.git
+cd Sensor-Metadata-Management-Platform
 cp .env.example .env
 ```
 

@@ -9,7 +9,6 @@ The metadata features are implemented. The shared Department schema and access a
 - [API examples and import instructions](argyris-api-examples.md)
 - [Database and migration handover](argyris-database.md)
 - [Acceptance criteria and validation evidence](../testing/argyris-backend-validation.md)
-- [AI tool selection, specifications and development log](argyris-ai-development-log.md)
 - [Shared Department and authorization integration handover](pr27-shared-integration.md)
 
 Use the repository README to install the backend and start PostGIS. Then run `python manage.py makemigrations --check --dry-run` and `python -m pytest -v` from `backend/`. An authenticated session alone grants no metadata access with the default policy; the shared adapter below must supply the user's Department scope.

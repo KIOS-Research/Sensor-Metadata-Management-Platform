@@ -11,7 +11,7 @@ from ..exports import DEVICE_COLUMNS, ELEMENT_COLUMNS, MEASUREMENT_COLUMNS
 from ..models import Measurement, NetworkElement, PhysicalDevice
 from .test_backend import API, FixturePolicy, create_catalog
 
-CLIENT_SAMPLE = Path(__file__).resolve().parents[3] / "docs" / "testing" / "limassol-real-data.xlsx"
+CLIENT_SAMPLE = Path(__file__).resolve().parents[3] / "docs" / "testing" / "limassol-sample-data.xlsx"
 
 
 def relabel(content, department):
